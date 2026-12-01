@@ -1,0 +1,86 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Plant Care Diary",
+  "welcomeMessage": "Welcome to your garden!",
+  "welcomeDescription": "Take care of your plants every day.",
+  "myPlants": "My Plants",
+  "noPlants": "No plants added yet.",
+  "plantDetails": "Plant Details",
+  "plantInformation": "Plant Information",
+  "plantName": "Plant Name",
+  "plantType": "Plant Type",
+  "wateringSchedule": "Watering Schedule",
+  "sunlightRequirements": "Sunlight Requirements",
+  "description": "Description",
+  "lastWatered": "Last Watered",
+  "nextWatering": "Next Watering",
+  "notWateredYet": "Not watered yet",
+  "markAsWatered": "Mark as Watered",
+  "addNewPlant": "Add New Plant",
+  "addYourPlant": "Add Your Plant",
+  "addPlantDescription": "Enter the information about your new plant.",
+  "takePlantPhoto": "Take Plant Photo",
+  "chooseFromGallery": "Choose from Gallery",
+  "savePlant": "Save Plant",
+
+  "photoAccessError": "Unable to access photos. Check your browser permissions. You can still add a plant without a photo.",
+
+  "apiUnavailable": "API unavailable. Using local plant data.",
+  "syncPending": "Plants loaded. Server synchronization pending.",
+  "unableToSave": "Unable to save plant data.",
+  "plantSaveFailed": "Plant added, but could not be saved.",
+  "wateringSaveFailed": "Watering updated, but could not be saved.",
+  "wateringSavedLocally": "Watering saved locally. API unavailable.",
+
+  "plantSavedToApi": "{name} saved to the local API!",
+  "@plantSavedToApi": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+
+  "plantSavedLocally": "{name} saved locally. API unavailable.",
+  "@plantSavedLocally": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+
+  "plantWatered": "{name} watered and saved to API!",
+  "@plantWatered": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+
+  "requiredField": "Please enter {field}",
+  "@requiredField": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+
+  "waterInDays": "{days, plural, =0{Water today} =1{Water tomorrow} other{Water in {days} days}}",
+  "@waterInDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+
+  "wateringOverview": "Watering Overview",
+  "dueToday": "Due Today",
+  "upcoming": "Upcoming",
+  "notDue": "Not Due",
+  "retry": "Retry"
+}

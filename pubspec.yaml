@@ -1,0 +1,37 @@
+name: plant_care_diary
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # English localization
+  flutter_localizations:
+    sdk: flutter
+
+  # Existing dependencies
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.4
+  flutter_local_notifications: ^23.0.3
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  shared_preferences: ^2.5.6
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
